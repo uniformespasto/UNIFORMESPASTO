@@ -209,41 +209,47 @@ img{max-width:100%}
     padding: 0 !important;
 }
 
-.nav-wrap {
-    min-height: 120px !important;
-    height: 120px !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: space-between !important;
-    gap: 20px !important;
+.nav-wrap{
+    min-height: 85px;
+    display:flex;
+    align-items:center;
+    gap:20px;
 }
 
-.brand {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: center !important;
-    justify-content: center !important;
-    min-width: 190px !important;
-    gap: 3px !important;
+.brand{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:0;
+    min-width:190px;
+    line-height:1;
 }
 
-.brand-logo {
-    width: 120px !important;
-    height: auto !important;
-    display: block !important;
+.brand-logo{
+    width:115px;
+    height:auto;
+    display:block;
 }
 
-.brand small {
-    display: block !important;
-    font-size: 9px !important;
-    color: #777 !important;
-    margin: 0 !important;
-    white-space: nowrap !important;
+.brand small{
+    display:block;
+    font-family: 'Times New Roman', Times, serif;
+    font-size:11px;
+    color:#a36d95;
+    margin-top:-25px;
+    white-space:nowrap;
 }
 
-.nav {
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    gap: 28px !important;
+.nav{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:24px;
+    flex:1;
+}
+
+.nav-whatsapp{
+    flex-shrink:0;
+    white-space:nowrap;
 }
