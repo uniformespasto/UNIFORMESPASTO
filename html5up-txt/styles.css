@@ -45,7 +45,8 @@ img{max-width:100%}
  linear-gradient(90deg,rgba(93, 91, 159, 0.98) 0%,rgba(20,17,48,.91) 45%,rgba(30,20,58,.45) 100%)}
 .hero-content{position:relative;display:grid;grid-template-columns:1fr 1fr;min-height:530px;align-items:center}
 .hero-copy{padding:55px 0;max-width:650px;text-align:center;margin:0 auto}
-.eyebrow{font-size:12px;font-weight:800;letter-spacing:2px;color:#bda2ff;margin:0 0 12px}
+.eyebrow{font-size:18px;font-weight:800;letter-spacing:2px;color:#dedce1;margin:0 0 20px}
+.eyebrow{text-align: center;}
 .hero h1{font-family:Montserrat;font-size:46px;line-height:1.08;margin:0 0 18px;letter-spacing:-1.5px}
 .hero h1 strong{display:block;color:#8a868f}
 .hero-text{font-size:17px;max-width:570px;color:#ece9f6}
@@ -57,7 +58,7 @@ img{max-width:100%}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:5px;font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.3px;transition:.2s}
 .btn:hover{transform:translateY(-2px)}
 .btn-green{background:var(--purple2);color:#fff}
-.btn-green{align-content: center;}
+.btn-green{text-align: center;}
 .btn-green:hover{background:var(--purple2)}
 .btn-outline{border:1px solid #585fed;color:#fff;background:rgba(255,255,255,.02)}
 .btn-purple{background:var(--purple);color:#fff}
@@ -224,7 +225,7 @@ img{max-width:100%}
 }
 
 .nav-wrap{
-    min-height: 85px;
+    min-height: 10px;
     display:flex;
     align-items:center;
     gap:20px;
@@ -244,7 +245,7 @@ img{max-width:100%}
     width: 150px;px;
     height:auto;
     display:block;
-    margin-top: -50px;
+    margin-top: -10px;
 }
 
 .brand small{
@@ -252,6 +253,63 @@ img{max-width:100%}
     font-family: 'Times New Roman', Times, serif;
     font-size:11px;
     color:#a36d95;
-    margin-top:-30px;
+    margin-top:10px;
     white-space:nowrap;
+}
+/* ENCABEZADO UNIFORMES PASTO */
+.header .nav-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* LOGO */
+.header .brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    text-decoration: none;
+    gap: 2px;
+}
+
+.header .brand-logo {
+    display: block;
+    width: 170px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.header .brand small {
+    font-size: 12px;
+    line-height: 1.2;
+    text-align: center;
+}
+
+/* MENÚ */
+.header .nav {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+/* WHATSAPP */
+.header .nav-whatsapp {
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+/* CELULARES */
+@media (max-width: 768px) {
+    .header .nav-wrap {
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .header .brand-logo {
+        width: 145px;
+        height: 55px;
+    }
 }
