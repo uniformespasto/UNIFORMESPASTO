@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo | Health Co.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="announce-bar">Envío gratis en compras superiores a $500.000 · Aplican términos y condiciones</div>
+    <div class="header-row">
+      <a class="logo" href="index.html">
+        <!-- FOTO: tu logo. Reemplaza el src por la ruta o URL de tu imagen. -->
+        <img src="RUTA_O_URL_DE_TU_LOGO" onerror="this.src='assets/placeholder.svg'" alt="Uniformes Pasto" class="logo-img">
+      </a>
+      <button class="nav-toggle" aria-label="Abrir menú">☰</button>
+      <nav class="main-nav">
+        <div class="nav-item has-dropdown">
+          <button type="button" class="nav-link">Uniformes <span class="caret">▾</span></button>
+          <div class="dropdown-panel">
+            <a href="categoria.html?cat=uniformes">Todos los uniformes</a>
+            <a href="categoria.html?cat=batas">Batas</a>
+            <a href="categoria.html?cat=chaquetas">Chaquetas</a>
+            <a href="categoria.html?cat=gorros">Gorros</a>
+          </div>
+        </div>
+        <div class="nav-item has-dropdown">
+          <button type="button" class="nav-link">Dispositivos <span class="caret">▾</span></button>
+          <div class="dropdown-panel">
+            <a href="categoria.html?cat=dispositivos">Todos los dispositivos</a>
+          </div>
+        </div>
+        <div class="nav-item has-dropdown">
+          <button type="button" class="nav-link">Accesorios <span class="caret">▾</span></button>
+          <div class="dropdown-panel">
+            <a href="categoria.html?cat=accesorios">Todos los accesorios</a>
+          </div>
+        </div>
+        <div class="nav-item has-dropdown">
+          <button type="button" class="nav-link">Equipos Especializados <span class="caret">▾</span></button>
+          <div class="dropdown-panel">
+            <a href="categoria.html?cat=equipos">Todos los equipos</a>
+          </div>
+        </div>
+        <a class="nav-link" href="contacto.html">Pedidos Grupales</a>
+        <a class="nav-link" href="contacto.html">Estudiantes</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="search-toggle" aria-label="Buscar">🔍</button>
+        <a class="icon-btn" href="contacto.html" aria-label="Mi cuenta">👤</a>
+        <a class="icon-btn cart-btn" href="carrito.html" aria-label="Carrito">🛒<span class="cart-count" data-cart-count>0</span></a>
+      </div>
+    </div>
+    <div class="search-bar" id="search-bar">
+      <div class="container">
+        <form id="search-form">
+          <input type="search" id="search-input" placeholder="Buscar productos..." aria-label="Buscar productos">
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <p class="breadcrumb"><a href="index.html">Inicio</a> / <span id="category-breadcrumb-current">Productos</span></p>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <h2 id="category-title">Todos los productos</h2>
+
+      <div class="category-toolbar">
+        <div class="filter-group">
+          <select id="filter-brand" aria-label="Filtrar por marca"></select>
+        </div>
+      </div>
+
+      <div class="product-grid" id="product-grid">
+        <!-- Se llena automáticamente desde js/main.js según la categoría/marca en la URL -->
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo" style="color:white;">Health<span>Co.</span></div>
+        <p>Uniformes, dispositivos y equipos para profesionales de la salud en Colombia.</p>
+      </div>
+      <div>
+        <h4>Nosotros</h4>
+        <ul>
+          <li><a href="nosotros.html">¿Quiénes somos?</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Categorías</h4>
+        <ul>
+          <li><a href="categoria.html?cat=uniformes">Uniformes</a></li>
+          <li><a href="categoria.html?cat=dispositivos">Dispositivos</a></li>
+          <li><a href="categoria.html?cat=accesorios">Accesorios</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Ayuda</h4>
+        <ul>
+          <li><a href="carrito.html">Mi carrito</a></li>
+          <li><a href="checkout.html">Finalizar pedido</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© Health Co. — Sitio propio para gestión de catálogo.</div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/573000000000" target="_blank" aria-label="Escríbenos por WhatsApp">💬</a>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

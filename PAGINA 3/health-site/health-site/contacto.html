@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | UNIFORMES PASTO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="announce-bar">Envío gratis en compras superiores a $500.000 · Aplican términos y condiciones</div>
+    <div class="header-row">
+            <a class="logo" href="index.html">
+              <img src="FOTOS/logo.png" alt="Uniformes Pasto" class="logo-img">
+            </a>      
+      <button class="nav-toggle" aria-label="Abrir menú">☰</button>
+      <nav class="main-nav">
+        <a href="categoria.html?cat=uniformes">Uniformes</a>
+        <a href="categoria.html?cat=batas">Batas</a>
+        <a href="categoria.html?cat=chaquetas">Chaquetas</a>
+        <a href="categoria.html?cat=dispositivos">Dispositivos</a>
+        <a href="categoria.html?cat=gorros">Gorros</a>
+        <a href="categoria.html?cat=accesorios">Accesorios</a>
+        <a href="categoria.html?cat=equipos">Equipos</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html" aria-current="page">Contacto</a>
+      </nav>
+      <div class="header-actions">
+        <a class="icon-link" href="carrito.html">🛒 Carrito <span class="cart-count" data-cart-count>0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <p class="breadcrumb"><a href="index.html">Inicio</a> / Contacto</p>
+
+    <div class="content-page">
+      <h1>Hablemos</h1>
+      <p>Escríbenos si tienes preguntas sobre tallas, disponibilidad, pedidos grupales o cualquier otro tema. Respondemos por WhatsApp, correo o el formulario a continuación.</p>
+
+      <div class="value-grid" style="margin-top:12px;">
+        <div class="value-item">
+          <h3>WhatsApp</h3>
+          <p>+57 300 000 0000 <!-- <-- NÚMERO DE WHATSAPP DE CONTACTO --></p>
+        </div>
+        <div class="value-item">
+          <h3>Correo</h3>
+          <p>uniformespasto@gmail.com <!-- <-- CORREO DE CONTACTO --></p>
+        </div>
+        <div class="value-item">
+          <h3>Horario</h3>
+          <p>Lunes a sábado, 8:00 a.m. – 6:00 p.m.</p>
+        </div>
+      </div>
+
+      <h2>Formulario de contacto</h2>
+      <form id="contact-form" onsubmit="event.preventDefault(); alert('Gracias, hemos recibido tu mensaje.');">
+        <div class="form-field">
+          <label for="ct-nombre">Nombre</label>
+          <input type="text" id="ct-nombre" required>
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="ct-email">Correo</label>
+            <input type="email" id="ct-email" required>
+          </div>
+          <div class="form-field">
+            <label for="ct-telefono">Teléfono</label>
+            <input type="tel" id="ct-telefono">
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="ct-mensaje">Mensaje</label>
+          <textarea id="ct-mensaje" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+      </form>
+      <p style="font-size:0.85rem; margin-top:10px;">
+        <!-- Este formulario es solo de interfaz: como no hay backend, no envía datos a ningún servidor.
+             Para recibir los mensajes de verdad, conéctalo a un servicio como Formspree, o cambia el
+             botón por un enlace mailto:contacto@tudominio.com -->
+      </p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo" style="color:white;">UNIFORMES PASTO<span></span></div>
+        <p>Uniformes, dispositivos y equipos para profesionales de la salud en Colombia.</p>
+      </div>
+      <div>
+        <h4>Nosotros</h4>
+        <ul>
+          <li><a href="nosotros.html">¿Quiénes somos?</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Categorías</h4>
+        <ul>
+          <li><a href="categoria.html?cat=uniformes">Uniformes</a></li>
+          <li><a href="categoria.html?cat=dispositivos">Dispositivos</a></li>
+          <li><a href="categoria.html?cat=accesorios">Accesorios</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Ayuda</h4>
+        <ul>
+          <li><a href="carrito.html">Mi carrito</a></li>
+          <li><a href="checkout.html">Finalizar pedido</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© Health Co. — Sitio propio para gestión de catálogo.</div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/573215173059" target="_blank" aria-label="Escríbenos por WhatsApp">💬</a>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
