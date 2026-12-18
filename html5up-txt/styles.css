@@ -1,5 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Caveat+Brush&display=swap');
 :root{
   --navy:#12112f;
   --navy2:#1b1944;
@@ -272,27 +272,28 @@ img{max-width:100%}
     justify-content: center;
     flex-shrink: 0;
     text-decoration: none;
-    gap: 2px;
+    gap: -800px;
 }
 
 .header .brand-logo {
     display: block;
     width: 170px;
-    height: 65px;
+    height: 80px;
     object-fit: contain;
 }
 
 .header .brand small {
-    font-size: 12px;
+    font-size: 15px;
     line-height: 1.2;
     text-align: center;
 }
 
 /* MENÚ */
 .header .nav {
+    
     display: flex;
     align-items: center;
-    gap: 18px;
+    gap: 40px;
 }
 
 /* WHATSAPP */
@@ -312,4 +313,72 @@ img{max-width:100%}
         width: 145px;
         height: 55px;
     }
+}
+.header .nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.header .nav a {
+    position: relative;
+    display: inline-block;
+    padding: 12px 0;
+    color: #263451;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+/* Línea animada */
+.header .nav a::after {
+    content: "";
+    position: absolute;
+    bottom: 4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #a75d91;
+    transition: width 0.3s ease;
+}
+
+/* Efecto al pasar el cursor */
+.header .nav a:hover {
+    color: #a75d91;
+}
+
+.header .nav a:hover::after {
+    width: 100%;
+}
+
+/* Sección activa */
+.header .nav a.active {
+    color: #a75d91;
+}
+
+.header .nav a.active::after {
+    width: 100%;
+}
+
+/* Adaptación a pantallas pequeñas */
+@media (max-width: 768px) {
+    .header .nav {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .header .nav a {
+        font-size: 11px;
+    }
+}
+/* Fuente manuscrita SOLO para el menú del encabezado */
+.header .nav a {
+    font-family: 'Permanent Marker', cursive;
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 0;
+    text-transform: none;
 }
