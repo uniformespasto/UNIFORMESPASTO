@@ -551,7 +551,7 @@ img{max-width:100%}
 /* CELULARES Y TABLETS */
 @media (max-width: 900px) {
     .hero {
-        padding: 45px 0;
+        padding: 4px 0;
     }
 
     .hero-content {
