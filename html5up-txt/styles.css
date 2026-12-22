@@ -243,10 +243,10 @@ img{max-width:100%}
 }
 
 .brand-logo{
-    width: 150px;px;
+    width: 150pxpx;
     height:auto;
     display:block;
-    margin-top: -10px;
+    margin-top: 10px;
 }
 
 .brand small{
