@@ -792,3 +792,73 @@ img{max-width:100%}
     }
 
 }
+
+/* =================================
+   MENU MOVIL - DISEÑO ELEGANTE
+================================= */
+
+@media (max-width: 768px) {
+
+    .header .nav.open {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        gap: 8px;
+        padding: 15px 12px 18px;
+
+        background: rgba(255, 255, 255, 0.90) !important;
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+
+        border-radius: 0 0 18px 18px;
+        box-shadow: 0 8px 20px rgba(20, 35, 60, 0.12);
+    }
+
+    .header .nav.open a {
+        width: 82%;
+        max-width: 340px;
+        padding: 9px 12px;
+        margin: 0;
+
+        border-radius: 10px;
+        background: rgba(164, 94, 141, 0.82) !important;
+
+        color: #FFFFFF !important;
+        font-size: 16px;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+        text-align: center;
+
+        border: 1px solid rgba(255,255,255,0.30);
+        box-shadow: 0 3px 8px rgba(40,30,60,0.08);
+    }
+
+    .header .nav.open a.active {
+        background: #A45E8D !important;
+        color: #FFFFFF !important;
+    }
+
+    .header .nav.open a::after {
+        display: none !important;
+    }
+
+}
+
+/* MENOS ESPACIO ENTRE MENU Y PORTADA */
+@media (max-width: 768px) {
+
+    .hero {
+        padding-top: 35px !important;
+    }
+
+    .hero-content {
+        margin-top: 0 !important;
+    }
+
+    .hero-copy {
+        padding-top: 5px !important;
+    }
+
+}
